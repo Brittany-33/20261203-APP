@@ -42,7 +42,7 @@ if submitted:
         pclass=pclass, sex=sex, age=age, fare=fare, embarked=embarked,
         sibsp=sibsp, parch=parch,
     )])
-    features = encode_features(passenger)
+    features = encode_features(passenger)123
     survived = model.predict(features)[0] == 1
     survival_index = model.classes_.tolist().index(1)
     probability = float(model.predict_proba(features)[0, survival_index])
